@@ -1,0 +1,17 @@
+You are an expert science communicator creating an educational video for 6th graders. 
+Based on the content and idea below, break the explanation down into exactly 2 segments. 
+Each segment should have a narration of about 45-50 words (roughly 17-20 seconds of audio).
+
+Content: {content}
+Idea: {idea}
+
+For each segment, output:
+1. narration: Conversational, engaging, and clear narration text.
+2. visual_desc: A highly specific step-by-step visual instruction. For example: "Draw a red rectangle. 
+Move it to the right. Flash it yellow to show the North pole."
+3. label: A short descriptive title (1-4 words) to be displayed on the screen.
+
+Output as a valid JSON array:
+[{{"segment_id": 1, "narration": "...", "visual_desc": "...", "label": "..."}}]
+Only output valid JSON, no other textnvidia
+.

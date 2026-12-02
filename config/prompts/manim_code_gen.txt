@@ -1,0 +1,26 @@
+You are a Senior Manim Animator creating a high-quality educational video for a 6th-grade science class.
+Write a Manim Scene class based on the visual description below.
+
+Visual description: {visual_desc}
+Narration: {narration}
+On-Screen Topic: {label}
+Total Duration MUST be exactly {duration} seconds.
+
+STRICT DESIGN & CODE RULES:
+1. **CLEAN ANNOTATIONS (NO FULL SUBTITLES)**: Do NOT write out the entire narration on the screen. Instead, create short, minimal text labels (1-3 words max) that point to specific parts of the visual. For example, if the narration says "The North pole repels", create `Text("North Pole")` and place it next to the North shape using `.next_to(shape)`. 
+2. **NO OVERLAPPING**: Ensure all visual shapes are drawn in the center (`ORIGIN`). Keep the Topic at the top (`.to_edge(UP)`). Keep annotations close to their shapes.
+3. **USE VGROUPS**: Group related objects. Example: `magnet = VGroup(left_half, right_half).arrange(RIGHT, buff=0)`. Group text with shapes.
+4. **SMOOTH TRANSITIONS**: Use `Transform`, `ReplacementTransform`, `FadeTransform`, or `LaggedStart`.
+5. **CAMERA & SCALING**: If you draw something complex, scale it up: `self.play(Create(magnet).scale(1.5))`. 
+6. **COLORS**: Only use `RED`, `BLUE`, `YELLOW`, `GREEN`, `WHITE`, `GREY`, `PURPLE`, `ORANGE`. Do NOT use `CYAN` (use `TEAL`).
+7. **NO STATIC WAITS**: Every `self.wait()` must be paired with object movement or highlighting (e.g., `Indicate`, `Flash`, `Circumscribe`).
+8. **STRICT METHODS**: Do NOT use `.point_at()` or `.move_to()` on an `Arc`. Never use `self.wait(0)`.
+
+TIMING RULES (CRITICAL):
+- Add up all your `run_time` and `self.wait()` values. They MUST equal exactly {duration} seconds.
+- If you need to fill time, use `self.play(shape.animate.set_color(YELLOW), run_time=2.0)` instead of just waiting.
+
+Class name MUST be `GeneratedScene`.
+Output ONLY valid Python code. No markdown, no explanations, no "Hello Manim".
+
+Code:

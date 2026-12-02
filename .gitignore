@@ -1,0 +1,36 @@
+# Ignore the workspace folder
+/workspace/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+
+# Node (if frontend uses it)
+node_modules/
+dist/
+build/
+
+# Video / media outputs (adjust as needed)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+
+# Logs & temp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
